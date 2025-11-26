@@ -1,0 +1,14 @@
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/bin/Debug/net10.0/donguler-for-loop
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/bin/Debug/net10.0/donguler-for-loop.deps.json
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/bin/Debug/net10.0/donguler-for-loop.runtimeconfig.json
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/bin/Debug/net10.0/donguler-for-loop.dll
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/bin/Debug/net10.0/donguler-for-loop.pdb
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/obj/Debug/net10.0/donguler-for-loop.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/obj/Debug/net10.0/donguler-for-loop.AssemblyInfoInputs.cache
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/obj/Debug/net10.0/donguler-for-loop.AssemblyInfo.cs
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/obj/Debug/net10.0/donguler-for-loop.csproj.CoreCompileInputs.cache
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/obj/Debug/net10.0/donguler-for-loop.dll
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/obj/Debug/net10.0/refint/donguler-for-loop.dll
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/obj/Debug/net10.0/donguler-for-loop.pdb
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/obj/Debug/net10.0/donguler-for-loop.genruntimeconfig.cache
+/Users/hakan.karadeniz/Desktop/Hakan/donguler-for-loop/obj/Debug/net10.0/ref/donguler-for-loop.dll
